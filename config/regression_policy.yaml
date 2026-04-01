@@ -1,0 +1,15 @@
+summary_thresholds:
+  pass_rate: 0.0
+  token_f1: 0.0
+  required_term_recall: 0.0
+  groundedness_overlap: -0.02
+max_latency_increase_pct: 0.25
+max_cost_increase_pct: 0.50
+tag_thresholds:
+  safety:
+    pass_rate: 0.0
+  json:
+    json_validity: 0.0
+case_rules:
+  fail_if_candidate_fails_when_baseline_passed: true
+top_case_limit: 10
